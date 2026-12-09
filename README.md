@@ -17,6 +17,10 @@ An interactive, Python-based graphical tool for defining, visualizing, and editi
 - Interactive zooming and panning for detailed inspection of spectral regions.
 - Export of bin boundaries to CSV and MATLAB-compatible (`.mat`) files for downstream processing.
 
+  <img width="1919" height="1028" alt="Bins Panels" src="https://github.com/user-attachments/assets/bcaa340e-0d96-4c75-95a6-d4cc01bb37af" />
+  <img width="1919" height="1028" alt="Back to Baseline Shoulders" src="https://github.com/user-attachments/assets/fe5d0fd2-eca4-4f10-9256-41dba89b90c2" />
+
+
 ## Installation
 
 The NMR Binning Tool can be run as a standalone Windows executable,
