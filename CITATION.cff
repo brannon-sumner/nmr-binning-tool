@@ -15,7 +15,7 @@ keywords:
   - Scientific software
   - Python
 # Add the following metadata once the repository and first release are finalized:
-# repository-code: "https://github.com/YOUR-USERNAME/nmr-binning-tool"
-# version: "1.0.0"
-# date-released: YYYY-MM-DD
+repository-code: "https://github.com/brannon-sumner/nmr-binning-tool"
+version: "1.2.0"
+date-released: 2026-12-09
 # doi: "10.xxxx/xxxxx"

@@ -1,5 +1,11 @@
 # NMR Binning Tool
 
+[![Latest Release](https://img.shields.io/github/v/release/brannon-sumner/nmr-binning-tool)](https://github.com/brannon-sumner/nmr-binning-tool/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/brannon-sumner/nmr-binning-tool/total)](https://github.com/brannon-sumner/nmr-binning-tool/releases)
+[![License](https://img.shields.io/github/license/brannon-sumner/nmr-binning-tool)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python)](https://www.python.org/)
+[![uv](https://img.shields.io/badge/Package%20Manager-uv-purple)](https://docs.astral.sh/uv/)
+
 An interactive, Python-based graphical tool for defining, visualizing, and editing nuclear magnetic resonance (NMR) spectral bins. The tool is designed to support metabolomics workflows by enabling researchers to inspect spectral regions, refine bin boundaries, and export bin definitions for downstream quantitative and statistical analyses.
 
 ## Features
@@ -12,9 +18,25 @@ An interactive, Python-based graphical tool for defining, visualizing, and editi
 
 ## Installation
 
-The project uses [uv](https://docs.astral.sh/uv/) to manage Python versions, dependencies, and virtual environments. No manual installation of individual Python packages is required.
+The NMR Binning Tool can be run as a standalone Windows executable,
+directly from GitHub using `uvx`, or from a local copy of the source code.
 
-### 1. Install uv
+### Option 1 — Standalone Windows executable (recommended)
+
+Download the latest Windows executable from the
+[GitHub Releases](https://github.com/brannon-sumner/nmr-binning-tool/releases/latest) page.
+
+[![Download Windows](https://img.shields.io/badge/Download-Windows-blue?logo=windows)](https://github.com/brannon-sumner/nmr-binning-tool/releases/latest/download/NMR-Binning-Tool-Windows-x64.exe)
+
+Once downloaded, launch the executable. No installation of Python,
+uv, or additional Python packages is required.
+
+### Option 2 — Run directly from GitHub using uvx
+
+The application can be downloaded and launched directly from GitHub
+using [uv](https://docs.astral.sh/uv/).
+
+#### Install uv
 
 **Windows (PowerShell):**
 
@@ -28,38 +50,66 @@ winget install --id astral-sh.uv -e
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-For alternative installation methods, see the [official uv installation guide](https://docs.astral.sh/uv/getting-started/installation/). Restart your terminal if necessary and verify the installation:
+For alternative installation methods, see the
+[official uv installation guide](https://docs.astral.sh/uv/getting-started/installation/).
+
+Restart your terminal if necessary and verify the installation:
 
 ```bash
 uv --version
 ```
 
-### 2. Download the repository
-
-Install [Git](https://git-scm.com/downloads) if it is not already available, then run:
+#### Launch the application
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/nmr-binning-tool.git
+uvx --from git+https://github.com/brannon-sumner/nmr-binning-tool.git nmr-binning-tool
+```
+
+uv will automatically obtain the application, create an isolated
+Python environment, install the required dependencies, and launch
+the application.
+
+The same command can be used to launch the application subsequently.
+
+### Option 3 — Install from source
+
+This method is recommended for developers and researchers who wish
+to reproduce the dependency environment or modify the source code.
+
+Install uv and [Git](https://git-scm.com/downloads) if they are not
+already available.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/brannon-sumner/nmr-binning-tool.git
 cd nmr-binning-tool
 ```
 
-Alternatively, select **Code → Download ZIP** on the GitHub repository page, extract the archive, and open a terminal in the extracted project folder.
+Alternatively, select **Code → Download ZIP** on the GitHub repository
+page, extract the archive, and open a terminal in the extracted folder.
 
-### 3. Install dependencies
-
-From the project folder, run:
-
-```bash
-uv sync --locked
-```
-
-uv will create an isolated virtual environment and install the required dependencies according to the project's `pyproject.toml` and `uv.lock` files. If a compatible Python installation is unavailable, uv can download one automatically.
-
-### 4. Launch the application
+Install the required dependencies:
 
 ```bash
-uv run --locked -m nmr_binning_tool.main
+uv sync --locked --no-dev
 ```
+
+Launch the application:
+
+```bash
+uv run --locked --no-dev nmr-binning-tool
+```
+
+The virtual environment does not need to be activated manually.
+The application can be launched using the same command on
+subsequent occasions.
+
+### Platform compatibility
+
+The standalone executable is intended for 64-bit Windows systems.
+The Python-based installation may also support macOS and Linux,
+subject to platform compatibility.
 
 The application can be launched using this command on subsequent occasions. The virtual environment does not need to be activated manually.
 
@@ -75,12 +125,45 @@ When using the tool for research, retain the original spectra, exported bin boun
 
 ## Updating the software
 
-If the repository was downloaded using Git, run the following commands from the project folder to retrieve and install updates:
+### Standalone Windows executable
+
+Download the latest executable from the
+[GitHub Releases](https://github.com/brannon-sumner/nmr-binning-tool/releases/latest)
+page and replace the previous executable.
+
+### uvx installation
+
+To check for updates and launch the application, run:
+
+```bash
+uvx --refresh --from git+https://github.com/brannon-sumner/nmr-binning-tool.git nmr-binning-tool
+```
+
+### Source installation
+
+If the repository was downloaded using Git, run the following
+commands from the project folder:
 
 ```bash
 git pull
-uv sync --locked
+uv sync --locked --no-dev
+uv run --locked --no-dev nmr-binning-tool
 ```
+
+### Scientific reproducibility
+
+For reproducible research, use a specific tagged release or commit
+and record its identifier rather than relying on the latest
+development version.
+
+A specific release can be launched using uvx. For example:
+
+```bash
+uvx --from git+https://github.com/brannon-sumner/nmr-binning-tool.git@v1.2.0 nmr-binning-tool
+```
+
+For dependency-level reproducibility, use the source installation
+method with the corresponding release's uv.lock file.
 
 For reproducible research, use a specific tagged release or commit and record its identifier rather than relying on the latest development version.
 
