@@ -1,21 +1,31 @@
 cff-version: 1.2.0
 message: "If you use this software in your research, please cite the specific version used."
+
 title: "NMR Binning Tool"
+version: "1.2.0"
+doi: "10.5281/zenodo.25019444" # Version Specific DOI
+date-released: 2026-12-09
 type: software
+
 authors:
   - family-names: Sumner
     given-names: Brannon
     affiliation: "University of Lethbridge, Department of Neuroscience"
-abstract: "An interactive Python-based graphical tool for the visualization, definition, editing, and export of NMR spectral bins for metabolomics research."
+    orcid: "https://orcid.org/0009-0006-6321-6230"
+
+abstract: >
+  An interactive Python-based graphical application for the
+  visualization, definition, editing, and export of nuclear
+  magnetic resonance (NMR) spectral bins for metabolomics
+  research and downstream quantitative and statistical analyses.
+
+repository-code: "https://github.com/brannon-sumner/nmr-binning-tool"
+
 license: MIT
+
 keywords:
   - NMR spectroscopy
   - Metabolomics
   - Spectral binning
   - Scientific software
   - Python
-# Add the following metadata once the repository and first release are finalized:
-repository-code: "https://github.com/brannon-sumner/nmr-binning-tool"
-version: "1.2.0"
-date-released: 2026-12-09
-# doi: "10.xxxx/xxxxx"

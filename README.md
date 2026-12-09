@@ -1,5 +1,6 @@
 # NMR Binning Tool
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25019443.svg)](https://doi.org/10.5281/zenodo.25019443)
 [![Latest Release](https://img.shields.io/github/v/release/brannon-sumner/nmr-binning-tool)](https://github.com/brannon-sumner/nmr-binning-tool/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/brannon-sumner/nmr-binning-tool/total)](https://github.com/brannon-sumner/nmr-binning-tool/releases)
 [![License](https://img.shields.io/github/license/brannon-sumner/nmr-binning-tool)](LICENSE)
