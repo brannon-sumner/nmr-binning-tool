@@ -1,0 +1,15 @@
+# Environment and build output
+.venv/
+dist/
+build/
+junk_scripts/
+__pycache__/
+*.pyc
+*.spec
+
+# Editor settings
+.vscode/
+
+# Local data: MATLAB datasets and exported bins are not part of the source
+*.mat
+bins.csv
