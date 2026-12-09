@@ -12,6 +12,7 @@ How to run:
 """
 
 import re
+import tempfile
 from pathlib import Path
 
 import PyInstaller.__main__
@@ -33,7 +34,7 @@ LAUNCHER_SCRIPT = HERE / "launcher.py"
 ICON_FILE = ASSETS_DIR / "nmr_icon.ico"
 VERSION_FILE = HERE / "version_info.txt"
 
-BUILD_DIR = ROOT / "build"
+BUILD_DIR = Path(tempfile.gettempdir()) / "NMR-Binning-Tool" / "build"
 DIST_DIR = ROOT / "dist"
 SPEC_DIR = BUILD_DIR / "spec"
 

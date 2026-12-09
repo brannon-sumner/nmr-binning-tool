@@ -8,6 +8,7 @@ authors = [{ name = "Brannon Sumner" }]
 
 dependencies = [
     "numpy",
+    "pyopengl>=3.1.10",
     "pyqt6",
     "pyqtgraph",
     "scipy",
