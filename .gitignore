@@ -11,5 +11,5 @@ __pycache__/
 .vscode/
 
 # Local data: MATLAB datasets and exported bins are not part of the source
-*.mat
-bins.csv
+# *.mat
+# bins.csv
