@@ -164,7 +164,7 @@ development version.
 A specific release can be launched using uvx. For example:
 
 ```bash
-uvx --from git+https://github.com/brannon-sumner/nmr-binning-tool.git@v1.2.0 nmr-binning-tool
+uvx --from git+https://github.com/brannon-sumner/nmr-binning-tool.git@v1.2.1 nmr-binning-tool
 ```
 
 For dependency-level reproducibility, use the source installation
@@ -176,12 +176,12 @@ For reproducible research, use a specific tagged release or commit and record it
 
 If you use the NMR Binning Tool to define, modify, or export NMR spectral bins as part of your research, please cite the specific version of the software used in your publication, thesis, or other scholarly work.
 
-Citation metadata is provided in [`CITATION.cff`](CITATION.cff) and can be accessed through the **Cite this repository** option on GitHub.
+Citation metadata is also provided in [`CITATION.cff`](CITATION.cff) and can be accessed through the **Cite this repository** option on GitHub.
 The application's **Citation** button and save confirmation also show the citation and a link to its DOI.
 
 **Suggested citation format:**
 
-> Sumner, B. (2026). NMR Binning Tool (Version v1.2.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25019443
+> Sumner, B. (2026). NMR Binning Tool (Version v1.2.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25019443
 
 A version-specific DOI, if available, is preferred for formal academic citations. This is avaliable through Zenodo.
 
