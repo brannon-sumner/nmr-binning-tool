@@ -11,7 +11,7 @@ An interactive, Python-based graphical tool for defining, visualizing, and editi
 
 ## Features
 
-- Interactive visualization of multiple NMR spectra.
+- High performance interactive visualization of multiple NMR spectra.
 - Manual creation, adjustment, and removal of spectral bins.
 - Independent bin boundaries, allowing unwanted spectral regions to be excluded.
 - Interactive zooming and panning for detailed inspection of spectral regions.
