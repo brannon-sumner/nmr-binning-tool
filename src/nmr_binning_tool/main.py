@@ -41,7 +41,7 @@ from nmr_binning_tool.import_matlab import load_matlab_database
 # =========================================================================
 
 APP_NAME = "NMR Binning Tool"
-APP_VERSION = "v1.2"
+APP_VERSION = "v1.2.1"
 APP_TITLE = f"{APP_NAME} {APP_VERSION} - by Brannon Sumner"
 
 

@@ -15,9 +15,12 @@ stacks: live drags in ``nmr_ui`` and dataset loading in ``main``.
 
 import csv
 import os
+from html import escape
 
 import numpy as np
 from pyqtgraph.Qt import QtWidgets, QtCore
+
+from nmr_binning_tool.citation import CITATION_HTML
 
 
 class BinModel(QtCore.QObject):
@@ -458,7 +461,8 @@ class BinModel(QtCore.QObject):
             self.unsaved_changes = False
             QtWidgets.QMessageBox.information(
                 None, "Save successful",
-                f"Bins saved to:\n  {filename}\n  {csv_filename}",
+                f"Bins saved to:<br>{escape(filename)}<br>{escape(csv_filename)}"
+                f"<br><br>{CITATION_HTML}",
             )
         except Exception as exc:
             progress.close()

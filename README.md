@@ -17,8 +17,8 @@ An interactive, Python-based graphical tool for defining, visualizing, and editi
 - Interactive zooming and panning for detailed inspection of spectral regions.
 - Export of bin boundaries to CSV and MATLAB-compatible (`.mat`) files for downstream processing.
 
-  <img width="1919" height="1028" alt="Bins Panels - Study Name Censored" src="https://github.com/user-attachments/assets/b53b37f0-5ace-4f88-9768-1a5a626ba037" />
-  <img width="1919" height="1028" alt="Back to Baseline Shoulders" src="https://github.com/user-attachments/assets/fe5d0fd2-eca4-4f10-9256-41dba89b90c2" />
+  <img width="1919" height="1028" alt="Bins Panels - Study Name Censored" src="assets/Bins Panels - Study Name Censored.png" />
+  <img width="1919" height="1028" alt="Back to Baseline Shoulders" src="assets/Back to Baseline Shoulders.png" />
 
 
 ## Installation
@@ -177,12 +177,13 @@ For reproducible research, use a specific tagged release or commit and record it
 If you use the NMR Binning Tool to define, modify, or export NMR spectral bins as part of your research, please cite the specific version of the software used in your publication, thesis, or other scholarly work.
 
 Citation metadata is provided in [`CITATION.cff`](CITATION.cff) and can be accessed through the **Cite this repository** option on GitHub.
+The application's **Citation** button and save confirmation also show the citation and a link to its DOI.
 
 **Suggested citation format:**
 
-> Sumner, B. (Year of release). *NMR Binning Tool* (Version X.Y.Z) [Computer software]. GitHub. Repository URL or release DOI.
+> Sumner, B. (2026). NMR Binning Tool (Version v1.2.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25019443
 
-A version-specific DOI, if available, is preferred for formal academic citations.
+A version-specific DOI, if available, is preferred for formal academic citations. This is avaliable through Zenodo.
 
 ## Reporting issues and contributing
 

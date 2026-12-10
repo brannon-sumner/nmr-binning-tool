@@ -7,8 +7,8 @@ Control panel for the NMR Binning Tool.
 This module provides :class:`ControlPanelUI`, the widget docked to the right of
 the NMR plot. It contains the dataset controls, bin operations (add, undo, redo,
 save), display toggles (bin visibility, bin editing, Chenomx offset, background
-spectrum opacity), the light/dark mode checkbox, and the Tutorial and Contact
-dialogs.
+spectrum opacity), the light/dark mode checkbox, and the Tutorial, Citation,
+and Contact dialogs.
 
 The panel only translates user actions into calls on the ``BinModel`` (data)
 and the ``NMRBinningUI`` (plot). It draws nothing itself. Changes made elsewhere
@@ -20,6 +20,7 @@ import os
 
 from pyqtgraph.Qt import QtWidgets, QtCore
 
+from nmr_binning_tool.citation import CITATION_HTML
 from nmr_binning_tool.theme import Theme
 
 
@@ -227,6 +228,10 @@ class ControlPanelUI(QtWidgets.QWidget):
         self.btn_tutorial.clicked.connect(self._show_tutorial)
         layout.addWidget(self.btn_tutorial)
 
+        self.btn_citation = QtWidgets.QPushButton("Citation")
+        self.btn_citation.clicked.connect(self._show_citation)
+        layout.addWidget(self.btn_citation)
+
         self.btn_contact = QtWidgets.QPushButton("Contact Author")
         self.btn_contact.clicked.connect(self._show_contact)
         layout.addWidget(self.btn_contact)
@@ -261,6 +266,7 @@ class ControlPanelUI(QtWidgets.QWidget):
         self.btn_redo.setStyleSheet(default_style)
         self.btn_save.setStyleSheet(self.theme.get_button_stylesheet("save"))
         self.btn_tutorial.setStyleSheet(self.theme.get_button_stylesheet("tutorial"))
+        self.btn_citation.setStyleSheet(default_style)
         self.btn_contact.setStyleSheet(self.theme.get_button_stylesheet("contact"))
 
     # ------------------------------------------------------------------
@@ -549,8 +555,13 @@ class ControlPanelUI(QtWidgets.QWidget):
             "8) Toggle <b>Chenomx Adjustment</b> for visual alignment with Chenomx.<br>"
             "9) Search spectra with <b>Search spectra...</b> and bins with <b>Search bins...</b> (by bin name/ppm).<br>"
             "10) Click a bin in the bin list to jump to it.<br>"
-            "11) Press <b>Ctrl+S</b> (or Save Bins) to save updates.",
+            "11) Press <b>Ctrl+S</b> (or Save Bins) to save updates.<br><br>"
+            f"12) {CITATION_HTML}",
         )
+
+    def _show_citation(self):
+        """Show the software citation."""
+        QtWidgets.QMessageBox.information(self, "Citation", CITATION_HTML)
 
     def _show_contact(self):
         """Show the author's contact addresses."""

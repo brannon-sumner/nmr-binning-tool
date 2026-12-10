@@ -1,9 +1,9 @@
-cff-version: 1.2.0
+cff-version: 1.2.1
 message: "If you use this software in your research, please cite the specific version used."
 
 title: "NMR Binning Tool"
-version: "1.2.0"
-doi: "10.5281/zenodo.25019444" # Version Specific DOI
+version: "1.2.1"
+doi: "10.5281/zenodo.25019443" # Non-Version Specific DOI
 date-released: 2026-12-09
 type: software
 
